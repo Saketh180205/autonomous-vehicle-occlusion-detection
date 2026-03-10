@@ -1,0 +1,14 @@
+# ignore videos
+*.mp4
+
+# ignore trained models
+*.pt
+
+# ignore training results
+runs/
+
+# ignore dataset
+dataset/
+
+# python cache
+__pycache__/
